@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="互動媒體設計的雙語課程網站，從使用者研究到 Figma 原型與設計評圖。">
+<title>互動媒體設計｜Interaction Media Studio</title>
+<link rel="stylesheet" href="studio.css">
+<script defer src="lessons.js"></script>
+<script defer src="studio.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-ui="skip">跳至主要內容</a>
+<header class="site-header"><div class="shell topbar">
+<a class="brand" href="#overview"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Interaction Media<br><strong>Studio</strong></span></a>
+<nav aria-label="Course navigation">
+<a href="#overview" data-ui="overview">課程總覽</a><a href="#modules" data-ui="modules">學習模組</a><a href="#lab" data-ui="lab">互動實驗</a><a href="#resources" data-ui="resources">學習資源</a><a href="#progress" data-ui="progress">學習歷程</a>
+</nav>
+<button id="language" class="secondary" type="button" lang="en" aria-label="Switch to English">EN</button>
+</div></header>
+<main id="main">
+<section class="hero" id="overview"><div class="shell hero-grid">
+<div><p class="eyebrow" data-ui="course">大葉大學設計系 · 16 週課程</p><h1 data-ui="heading">互動媒體設計</h1><p class="hero-sub" data-ui="heroSub">Interaction Media Design</p><p class="intro" data-ui="intro">從使用者研究、介面設計到可操作的 Figma 原型。用觀察和測試修正設計，並在評圖中說明每一項決策如何幫助使用者。</p><div class="actions"><a class="primary" href="#modules" data-ui="start">開始學習</a><a class="secondary" href="#lab" data-ui="try">試做互動實驗</a></div></div>
+<div class="hero-board" aria-label="Course deliverables">
+<div class="board-top"><strong data-ui="output">學期設計成果</strong><span data-ui="weeks">16 週</span></div>
+<div class="matrix">
+<div><b>01</b><h2 data-ui="research">使用者研究</h2><p data-ui="rOut">訪談洞察與需求定義</p></div>
+<div><b>02</b><h2 data-ui="ui">介面與系統</h2><p data-ui="uOut">任務流程與元件變體</p></div>
+<div><b>03</b><h2 data-ui="prototype">互動原型</h2><p data-ui="pOut">Figma 原型與任務測試</p></div>
+<div><b>04</b><h2 data-ui="critique">設計評圖</h2><p data-ui="cOut">前後比較與設計論證</p></div>
+</div></div>
+</div></section>
+<section class="shell section" id="modules"><p class="eyebrow">01 / MODULES</p><h2 data-ui="modules">學習模組</h2><p class="section-note" data-ui="moduleNote">選擇階段與週次，閱讀設計概念、完成實作並檢核理解。</p><div id="module-buttons" class="module-buttons" aria-label="Course phases"></div>
+<div class="lesson-grid"><aside id="week-buttons" aria-label="Weeks"></aside><article id="lesson" class="panel" aria-labelledby="lesson-heading"></article></div></section>
+<section class="lab-section" id="lab"><div class="shell section"><p class="eyebrow">02 / INTERACTIVE LAB</p><h2 data-ui="labTitle">介面實驗室</h2><p class="section-note" data-ui="labNote">設定 A、B 兩版，操作同一個送出任務，觀察介面優先順序與送出回饋。</p>
+<div class="lab-grid"><div class="panel controls"><h3 data-ui="settings">實驗設定</h3><label for="emphasis" data-ui="emphasis">版本 B｜主按鈕醒目程度</label><select id="emphasis"><option value="high" data-ui="high">高｜實心底色</option><option value="low" data-ui="low">低｜文字按鈕</option></select>
+<label class="check"><input id="confirmation" type="checkbox" checked><span data-ui="showFeedback">版本 B｜顯示送出成功回饋</span></label>
+<p data-ui="labPrompt">在 A、B 各送出一次。哪一版較容易辨認主要操作？你如何知道已送出？</p>
+<label for="observation" data-ui="observation">記錄一項觀察與下一步</label><textarea id="observation" rows="3"></textarea><button id="save-observation" class="primary" data-ui="save">儲存觀察</button><p id="save-status" class="status" role="status"></p></div>
+<div class="lab-examples"><div class="mock" data-version="a"><h3 data-ui="versionA">A｜基準版</h3><div class="mock-screen"><p data-ui="mockTag">校園展覽</p><strong data-ui="mockTitle">預約參觀</strong><p data-ui="mockCopy">週五 14:00 · 設計館</p><button class="secondary lab-submit" data-ui="submit">送出預約</button><p class="lab-result" role="status"></p></div></div><div class="mock" data-version="b"><h3 data-ui="versionB">B｜比較版</h3><div class="mock-screen"><p data-ui="mockTag">校園展覽</p><strong data-ui="mockTitle">預約參觀</strong><p data-ui="mockCopy">週五 14:00 · 設計館</p><button class="primary lab-submit" data-ui="submit">送出預約</button><p class="lab-result" role="status"></p></div></div><p class="lab-disclosure" data-ui="simulation">教學模擬。設計判斷可在真人任務測試中再驗證。</p></div></div></div></section>
+<section class="shell section" id="resources"><p class="eyebrow">03 / RESOURCES</p><h2 data-ui="resources">學習資源</h2><div class="resource-grid" id="resource-grid"></div></section>
+<section class="shell section" id="progress"><p class="eyebrow">04 / LEARNING RECORD</p><h2 data-ui="progress">學習歷程</h2><p class="section-note" data-ui="local">紀錄儲存在目前的瀏覽器，可匯出自我檢核與實驗觀察。</p><div id="stats" class="stats" aria-live="polite"></div><div class="table-wrap"><table><thead><tr><th data-ui="week">週次</th><th data-ui="topic">主題</th><th data-ui="quiz">自我檢核</th><th data-ui="practice">實作狀態</th></tr></thead><tbody id="progress-rows"></tbody></table></div><div class="actions"><button id="export" class="primary" data-ui="export">匯出 CSV</button><button id="print" class="secondary" data-ui="print">列印學習歷程</button></div><p id="storage-status" role="status"></p></section>
+</main>
+<footer><div class="shell"><strong>Interaction Media Studio</strong><span data-ui="footer">互動媒體設計 · 劉宜芬</span><a href="#overview" data-ui="top">回到頁首</a></div></footer>
+</body>
+</html>
